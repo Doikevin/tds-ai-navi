@@ -1,3 +1,4 @@
 fetched_at,temperature,apparent_temperature,precipitation,rain,weather_code,cloud_cover,wind_speed,humidity
 2026-12-01T02:25:59+09:00,12.3,9.8,0.0,0.0,0,0,12.7,71
 2026-12-02T20:58:32+09:00,13.4,12.0,0.0,0.0,1,26,7.6,74
+2026-12-03T23:41:58+09:00,15.6,12.7,0.0,0.0,0,8,20.0,70
