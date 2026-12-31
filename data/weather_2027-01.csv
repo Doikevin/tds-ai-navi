@@ -1,0 +1,2 @@
+fetched_at,temperature,apparent_temperature,precipitation,rain,weather_code,cloud_cover,wind_speed,humidity
+2027-01-01T05:14:20+09:00,5.6,3.5,0.0,0.0,1,29,3.6,82
